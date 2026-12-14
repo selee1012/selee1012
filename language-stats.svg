@@ -84,7 +84,7 @@
           <rect
             x="165"
             y="61"
-            width="295.58"
+            width="294.78"
             height="16"
             rx="4"
             fill="#b07219"
@@ -95,7 +95,7 @@
             y="74"
             text-anchor="end"
             class="percent">
-            62.9%
+            62.7%
           </text>
         
           <text
@@ -117,7 +117,7 @@
           <rect
             x="165"
             y="93"
-            width="89.23"
+            width="88.99"
             height="16"
             rx="4"
             fill="#3572A5"
@@ -128,7 +128,7 @@
             y="106"
             text-anchor="end"
             class="percent">
-            19.0%
+            18.9%
           </text>
         
           <text
@@ -150,7 +150,7 @@
           <rect
             x="165"
             y="125"
-            width="54.90"
+            width="56.03"
             height="16"
             rx="4"
             fill="#A97BFF"
@@ -161,7 +161,7 @@
             y="138"
             text-anchor="end"
             class="percent">
-            11.7%
+            11.9%
           </text>
         
           <text
@@ -183,7 +183,7 @@
           <rect
             x="165"
             y="157"
-            width="26.86"
+            width="26.79"
             height="16"
             rx="4"
             fill="#3178c6"
