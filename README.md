@@ -40,7 +40,7 @@
 ### Projects
 
 * [RuleUp](https://github.com/RuleUp-ASM/Backend): 위치·걸음 수·앱 사용 시간 등을 활용한 자동 인증 기반 그룹 습관 챌린지 서비스 (2026.06 - )
-* [ETF-Agent]: AI 에이전트 기반 ETF 데이터 분석 및 투자 정보 제공 서비스 (2026.11)
+* [ETF-Agent](https://github.com/selee1012/ETF-Agent): AI 에이전트 기반 ETF 데이터 분석 및 투자 정보 제공 서비스 (2026.11)
 * [GlobalStep](https://github.com/selee1012/fullback-backend-showcase): 외국인 여행자를 위한 다국어 위치 기반 산책로 가이드 서비스 (2026.04 - 2026.06)
 * [기술 트렌드 자동 분류·분석 시스템](https://github.com/selee1012/BDProject): Kafka·Spark 기반 개발 기술 트렌드 수집 및 연관 기술 분석 시스템 (2026.06)
 
